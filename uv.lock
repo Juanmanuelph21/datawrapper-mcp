@@ -849,8 +849,8 @@ wheels = [
 
 [[package]]
 name = "datawrapper"
-version = "2.1.1.dev87+g77ae57722"
-source = { git = "https://github.com/Juanmanuelph21/Datawrapper?branch=cambio#77ae5772213f03ca799e1961b91ab2382f47f6cc" }
+version = "2.1.1.dev89+g8ebb8e683"
+source = { git = "https://github.com/chekos/Datawrapper?branch=main#8ebb8e6835bac9b5beac8d2920132361c9034fef" }
 dependencies = [
     { name = "chardet" },
     { name = "clevercsv" },
@@ -903,7 +903,7 @@ test = [
 
 [package.metadata]
 requires-dist = [
-    { name = "datawrapper", git = "https://github.com/Juanmanuelph21/Datawrapper?branch=cambio" },
+    { name = "datawrapper", git = "https://github.com/chekos/Datawrapper?branch=main" },
     { name = "exceptiongroup", marker = "python_full_version < '3.11'" },
     { name = "fastmcp", extras = ["apps"], specifier = "==4.0.3" },
     { name = "mcp", specifier = ">=2.0.0,<3.0.0" },

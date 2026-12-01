@@ -75,10 +75,10 @@ datawrapper_mcp = ["py.typed"]
 
 [tool.setuptools_scm]
 
-# CAMBIO fork only: use the forked datawrapper library, which carries the new
-# chart classes before they are released upstream. Never send this upstream.
+# CAMBIO fork only: use the datawrapper library from upstream main, which
+# carries fixes not yet released on PyPI. Never send this upstream.
 [tool.uv.sources]
-datawrapper = { git = "https://github.com/Juanmanuelph21/Datawrapper", branch = "cambio" }
+datawrapper = { git = "https://github.com/chekos/Datawrapper", branch = "main" }
 
 [tool.vulture]
 min_confidence = 80
